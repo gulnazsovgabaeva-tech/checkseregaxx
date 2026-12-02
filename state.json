@@ -1,16 +1,15 @@
 {
   "signals": [
-    "menu|40% Off Sleep",
-    "sale|Cozy Plush Robe|$69.95|$29.95",
-    "sale|CozyFlannel™ Cotton Long Pajama Set|$79.95|$47.97",
-    "sale|CozyFlannel™ Cotton Long Tee-Jama & Scrunchie Set|$69.95|$41.97",
-    "sale|CozyFlannel™ Cotton Short Pajama Set|$69.95|$41.97",
-    "sale|CozyFlannel™ Cotton Velvet-Trim Long Pajama Set|$79.95|$47.97",
-    "sale|Signature Satin Luxe Long Pajama Set|$99.95|$59.97",
-    "sale|SoSoft™ Modal Long Pajama Set|$79.95|$47.97",
-    "sale|Waffle Knit Long-Sleeve Short Pajama Set|$54.95|$32.97",
-    "sale|Waffle-Knit Cotton Tank & Pant Pajama Set|$59.95|$35.97"
+    "banner|Buy 2, Get 2 Free VS Beauty Just Dropped Fine",
+    "banner|Buy 2, Get 2 Free VS Beauty Victoria's Secret",
+    "menu|2/$50 Lace Camis",
+    "sale|Cozy Plush Robe|$69.95|$25.00",
+    "sale|CozyFlannel™ Cotton Long Pajama Set|$79.95|$39.95",
+    "sale|CozyFlannel™ Cotton Long Tee-Jama & Scrunchie Set|$69.95|$39.95",
+    "sale|CozyFlannel™ Cotton Short Pajama Set|$69.95|$39.95",
+    "sale|Waffle Knit Long-Sleeve Short Pajama Set|$54.95|$39.95",
+    "sale|Waffle-Knit Cotton Tank & Pant Pajama Set|$59.95|$39.95"
   ],
   "initialized": true,
-  "last_checked": "2026-12-01T12:05:05+00:00"
+  "last_checked": "2026-12-02T11:13:05+00:00"
 }
