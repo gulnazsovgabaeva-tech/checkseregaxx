@@ -1,11 +1,10 @@
 {
   "signals": [
     "banner|BUY ONE, GET ONE FREE Pajama Sets TODAY ONLY BUY ONE, GE",
-    "banner|Buy One, Get One Free PJs Low Stock Victoria's Secret Lu",
     "banner|Buy One, Get One Free PJs Trending Victoria's Secret Coz",
-    "banner|Buy One, Get One Free PJs Trending Victoria's Secret Lux",
+    "banner|Buy One, Get One Free PJs Trending Victoria's Secret Sig",
+    "banner|Buy One, Get One Free PJs Trending Victoria's Secret SoS",
     "banner|Buy One, Get One Free PJs Victoria's Secret / Women's Sl",
-    "banner|Buy One, Get One Free PJs Victoria's Secret Luxe Plush C",
     "menu|2/$50 Lace Camis",
     "menu|Shop NowTODAY ONLY BUY ONE, GET<br /> ONE FREE <em>Pajama Sets</em>",
     "menu|TODAY ONLY BUY ONE, GET<br /> ONE FREE <em>Pajama Sets</em>",
@@ -14,5 +13,5 @@
     "sale|Cozy Plush Robe|$69.95|$39.95"
   ],
   "initialized": true,
-  "last_checked": "2026-12-03T13:45:56+00:00"
+  "last_checked": "2026-12-04T08:31:08+00:00"
 }
