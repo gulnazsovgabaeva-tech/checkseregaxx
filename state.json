@@ -1,12 +1,13 @@
 {
   "signals": [
+    "banner|BOGO VS PJ's & Clothing The Fan-Fave Is Back",
+    "banner|BOGO VS PJ's & Clothing Trending Victoria's",
+    "banner|BOGO VS PJ's & Clothing Victoria's Secret /",
     "menu|2/$50 Lace Camis",
-    "sale|CozyFlannel™ Cotton Long Pajama Set|$79.95|$35.00",
-    "sale|CozyFlannel™ Cotton Long Tee-Jama & Scrunchie Set|$69.95|$30.00",
-    "sale|CozyFlannel™ Cotton Short Pajama Set|$69.95|$30.00",
-    "sale|Waffle Knit Henley Long Pajama Set|$64.95|$30.00",
-    "sale|Waffle-Knit Cotton Tank & Pant Pajama Set|$59.95|$30.00"
+    "menu|Buy One, Get One Free PJs",
+    "menu|Two Days Only: Buy One, Get One Free All Clothing",
+    "sale|Cozy Plush Robe|$69.95|$29.95"
   ],
   "initialized": true,
-  "last_checked": "2026-12-10T06:23:32+00:00"
+  "last_checked": "2026-12-10T23:23:54+00:00"
 }
