@@ -1,13 +1,16 @@
 {
   "signals": [
-    "banner|BOGO VS PJ's & Clothing New Color Victoria's",
-    "banner|BOGO VS PJ's & Clothing Trending Victoria's",
-    "banner|BOGO VS PJ's & Clothing Victoria's Secret /",
-    "menu|2/$50 Lace Camis",
-    "menu|Buy One, Get One Free PJs",
-    "menu|Last Day: Buy One, Get One Free All Clothing",
-    "sale|Cozy Plush Robe|$69.95|$29.95"
+    "menu|40% Off Sleep",
+    "sale|Cozy Plush Robe|$69.95|$29.95",
+    "sale|CozyFlannel™ Cotton Long Pajama Gift Set|$99.95|$59.97",
+    "sale|CozyFlannel™ Cotton Long Pajama Set|$79.95|$35.00",
+    "sale|CozyFlannel™ Cotton Short Pajama Set|$69.95|$35.00",
+    "sale|Signature Satin Long Pajama Set|$89.95|$39.95",
+    "sale|Signature Satin Short Pajama Set|$79.95|$39.95",
+    "sale|SoSoft™ Modal Long Pajama Set|$79.95|$39.95",
+    "sale|SoSoft™ Modal Short Pajama Set|$69.95|$39.95",
+    "sale|Waffle-Knit Cotton Tank & Pant Pajama Set|$59.95|$30.00"
   ],
   "initialized": true,
-  "last_checked": "2026-12-12T06:03:51+00:00"
+  "last_checked": "2026-12-12T22:39:04+00:00"
 }
