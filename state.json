@@ -1,18 +1,7 @@
 {
   "signals": [
-    "menu|40% Off Sleep",
-    "sale|Cozy Plush Robe|$69.95|$29.95",
-    "sale|CozyFlannel™ Cotton Long Pajama Gift Set|$99.95|$59.97",
-    "sale|CozyFlannel™ Cotton Long Pajama Set|$79.95|$35.00",
-    "sale|CozyFlannel™ Cotton Long Tee-Jama & Scrunchie Set|$69.95|$35.00",
-    "sale|CozyFlannel™ Cotton Short Tee-Jama & Scrunchie Set|$59.95|$35.00",
-    "sale|CozyFlannel™ Cotton Velvet-Trim Long Pajama Set|$79.95|$35.00",
-    "sale|Signature Satin Long Pajama Set|$89.95|$53.97",
-    "sale|Signature Satin Short Pajama Set|$79.95|$47.97",
-    "sale|SoSoft™ Modal Long Pajama Set|$79.95|$47.97",
-    "sale|SoSoft™ Modal Short Pajama Set|$69.95|$41.97",
-    "sale|Waffle Knit Long-Sleeve Short Pajama Set|$54.95|$30.00"
+    "menu|40% Off Sleep"
   ],
   "initialized": true,
-  "last_checked": "2026-12-16T17:53:05+00:00"
+  "last_checked": "2026-12-16T23:56:22+00:00"
 }
